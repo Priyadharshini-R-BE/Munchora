@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  @apply bg-cream text-ink font-sans overflow-x-hidden;
+}
+h1,
+h2,
+h3 {
+  @apply font-display leading-[.95] tracking-tight;
+}
+section {
+  scroll-margin-top: 72px;
+}
+:focus-visible {
+  outline: 3px solid #171717;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #ffc857;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-bold transition hover:-translate-y-1 active:scale-95;
+  }
+  .wrap {
+    @apply mx-auto max-w-6xl px-5;
+  }
+  .h2 {
+    @apply text-4xl md:text-6xl;
+  }
+}
